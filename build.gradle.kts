@@ -13,7 +13,7 @@ val gsonVersion = "2.8.6"
 val httpClientVersion = "5.0.1"
 
 plugins {
-    kotlin("jvm") version "1.4.20"
+    kotlin("jvm") version "1.9.25"
     id("org.jetbrains.dokka") version "1.4.10"
     application
     id("com.adarshr.test-logger") version "2.1.0"
